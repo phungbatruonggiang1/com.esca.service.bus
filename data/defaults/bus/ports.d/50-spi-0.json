@@ -1,0 +1,2 @@
+{"name": "spi-0", "kind": "spi", "node": "/dev/spidev0.0", "params": {"speed_hz": 1000000, "mode": 0},
+ "note": "spidev is not enabled in the device tree yet"}

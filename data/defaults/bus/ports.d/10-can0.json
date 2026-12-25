@@ -1,0 +1,3 @@
+{"name": "can0", "kind": "can", "node": "can0", "vehicle": true,
+ "params": {"signal_ids": []},
+ "note": "mttcan on the DX-U2100; the vehicle bus, read only"}

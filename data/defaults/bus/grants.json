@@ -1,0 +1,6 @@
+{
+  "esca-iot":     {"rs485-0": "rw", "rs232-0": "rw", "i2c-1": "rw", "spi-0": "rw", "dio": "rw"},
+  "esca-vehicle": {"can0": "r", "dio.in1": "r", "dio.in2": "r"},
+  "esca-anomaly": {"can0": "r"},
+  "esca-health":  {"*": "r"}
+}

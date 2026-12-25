@@ -1,0 +1,18 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Engine Body
+
+BO_ 2364540158 EEC1: 8 Engine
+ SG_ EngineSpeed : 24|16@1+ (0.125,0) [0|8031.875] "rpm" Vector__XXX
+
+BO_ 256 VehicleSpeedMsg: 8 Body
+ SG_ VehicleSpeed : 7|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+
+BO_ 512 BatteryMsg: 2 Body
+ SG_ BatteryVoltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+
+CM_ "Example only. Replace with the test vehicle's DBC in /etc/esca/vehicle/vehicle.dbc.";

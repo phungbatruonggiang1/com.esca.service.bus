@@ -1,0 +1,3 @@
+{"name": "rs232-0", "kind": "serial", "node": "/dev/ttyTHS2",
+ "params": {"baud": 115200, "parity": "N", "stop": 1},
+ "note": "tty to be confirmed on the board"}

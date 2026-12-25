@@ -1,0 +1,9 @@
+{
+    "port": "can0",
+    "signals": {
+        "speed_kmh": {"dbc": "VehicleSpeed", "period_ms": 20, "deadband": 0.1},
+        "engine_rpm": {"dbc": "EngineSpeed", "period_ms": 20, "deadband": 10},
+        "battery_v": {"dbc": "BatteryVoltage", "period_ms": 100, "deadband": 0.05},
+        "ignition": {"line": "dio.in2"}
+    }
+}

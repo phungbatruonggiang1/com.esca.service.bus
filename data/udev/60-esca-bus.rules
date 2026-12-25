@@ -1,0 +1,4 @@
+# Device nodes esca-busd opens as user esca-bus (SDD-61).
+SUBSYSTEM=="gpio", KERNEL=="gpiochip*", GROUP="esca-io", MODE="0660"
+SUBSYSTEM=="i2c-dev", GROUP="esca-io", MODE="0660"
+SUBSYSTEM=="spidev", GROUP="esca-io", MODE="0660"

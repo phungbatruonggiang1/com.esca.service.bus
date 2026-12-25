@@ -1,0 +1,7 @@
+{"name": "dio", "kind": "gpio", "node": "gpiochip0",
+ "note": "offsets are placeholders until the DIO pin map is available",
+ "lines": [
+   {"name": "out1", "offset": 0, "dir": "out", "safe": 0, "class": "actuator"},
+   {"name": "out2", "offset": 1, "dir": "out", "safe": 0, "class": "actuator"},
+   {"name": "in1", "offset": 2, "dir": "in", "edge": "both", "debounce_ms": 20},
+   {"name": "in2", "offset": 3, "dir": "in", "edge": "both", "debounce_ms": 20}]}

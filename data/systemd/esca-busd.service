@@ -1,0 +1,39 @@
+[Unit]
+Description=ESCA bus service (CAN, serial, Modbus, I2C, SPI, DIO)
+Requires=dbus.socket
+After=dbus.socket esca-guardd.service esca-logd.service
+Wants=esca-guardd.service esca-logd.service
+Before=esca-platform.target
+
+StartLimitIntervalSec=300
+StartLimitBurst=5
+
+[Service]
+Type=notify
+NotifyAccess=main
+ExecStart=/usr/sbin/esca-busd
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+RestartSec=1
+WatchdogSec=5s
+User=esca-bus
+Group=esca-bus
+# esca-io owns gpiochip, i2c-dev and spidev nodes (udev rule from the package).
+SupplementaryGroups=esca dialout esca-io
+CapabilityBoundingSet=
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+DeviceAllow=char-ttyTHS rw
+DeviceAllow=char-ttyS rw
+DeviceAllow=char-ttyUSB rw
+DeviceAllow=char-gpiochip rw
+DeviceAllow=char-i2c rw
+DeviceAllow=char-spidev rw
+RestrictAddressFamilies=AF_UNIX AF_CAN AF_NETLINK
+MemoryMax=64M
+OOMScoreAdjust=-800
+
+[Install]
+WantedBy=esca-platform.target

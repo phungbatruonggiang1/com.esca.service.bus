@@ -1,0 +1,3 @@
+{"name": "rs485-0", "kind": "serial", "node": "/dev/ttyTHS1",
+ "params": {"baud": 9600, "parity": "N", "stop": 1, "rs485": true},
+ "note": "tty to be confirmed on the board"}
